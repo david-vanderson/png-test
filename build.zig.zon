@@ -1,0 +1,13 @@
+.{
+    .name = .dvui_demo,
+    .fingerprint = 0x5157a5a9478a7694,
+    .version = "0.0.1",
+    .dependencies = .{
+        .dvui = .{
+            .path = "../dvui",
+            //.url = "git+https://github.com/david-vanderson/dvui.git#f4c972717f38bd86b5df7dbca612069a7898f220",
+            //.hash = "dvui-0.2.0-AQFJmWun0gB-yZoJQEk6ml8PfU6ZeBYTYNZuFSmnBkNJ",
+        },
+    },
+    .paths = .{""},
+}
